@@ -78,7 +78,7 @@ Whether you are a beginner or an aspiring Data Scientist, this repository will h
 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/Data-Visualization-with-Python.git
+git clone https://github.com/Sonu83497/Data-Visualization.git
 ```
 
 Move into the project directory
